@@ -43,6 +43,8 @@ pyperclip.copy("인천날씨")
 pyautogui.hotkey("ctrl","v")
 time.sleep(0.5)
 
+위와 같은 방식으로 전개
+
 pyautogui.write(["enter"])
 time.sleep(1)
 
@@ -53,5 +55,5 @@ end_x=2261
 end_y =  2241
 
 pyautogui.screenshot('인천날씨.png', region = (start_x,start_y,end_x - start_x,end_y -start_y))
-
+인천 날씨 저장하기
 
